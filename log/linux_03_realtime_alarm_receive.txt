@@ -1,0 +1,170 @@
+/tmp/ncia-tester-v2
+NmsSession_Impl
+IOR:000000000000003149444C3A6D746E6D2E746D666F72756D2E6F72672F6E6D7353657373696F6E2F4E6D7353657373696F6E5F493A312E3000000000000000010000000000000070000102000000000E31302E3230302E3230362E39360094360000001C5374616E64617264496D706C4E616D652F00200A39172B1E47010B0B000000020000000000000008000000004A414300000000010000001C00000000000100010000000105010001000101090000000105010001
+IOR:000000000000003149444C3A6D746E6D2E746D666F72756D2E6F72672F656D7353657373696F6E2F456D7353657373696F6E5F493A312E3000000000000000010000000000000078000102000000000E31302E3230302E3230362E39360024650000001F313738303231393933302F73657373696F6E2F0635200A341E240349010A1400000000020000000000000008000000004A41430000000001000000200000000000010001000000010501000100010109000000020501000100010100
+Session is alive !
+in the function StructuredPushConsumerImpl .
+接收到新的事件8354,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_HEARTBEAT	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	8354
+		objectName   	Name=EMS,Value=Raisecom/NNM
+		objectTypeQualifier   	OT_EMS
+		emsTime   	2026-12-01 09:53:10
+		heartbeatinterval   	10
+		objectType   	>>解析事件8354完毕
+
+Session is alive !
+接收到新的事件8355,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_HEARTBEAT	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	8355
+		objectName   	Name=EMS,Value=Raisecom/NNM
+		objectTypeQualifier   	OT_EMS
+		emsTime   	2026-12-01 09:53:20
+		heartbeatinterval   	10
+		objectType   	>>解析事件8355完毕
+
+Session is alive !
+接收到新的事件8356,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_HEARTBEAT	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	8356
+		objectName   	Name=EMS,Value=Raisecom/NNM
+		objectTypeQualifier   	OT_EMS
+		emsTime   	2026-12-01 09:53:30
+		heartbeatinterval   	10
+		objectType   	>>解析事件8356完毕
+
+接收到新的事件636758,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636758
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:53:33
+		neTime   	2026-12-01 09:53:33
+		isClearable   	false
+		probableCause   	unidentified
+		probableCauseQualifier   	500024
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:53:33
+		strRecoveryTime   	1970-01-01 08:00:00
+		alarmTypeID   	500024
+		meName   	88
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LINK_DOWN
+		affectedBusinessCodes   	
+>>解析事件636758完毕
+
+接收到新的事件636759,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636759
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:53:33
+		neTime   	2026-12-01 09:53:33
+		isClearable   	false
+		probableCause   	unidentified
+		probableCauseQualifier   	323058
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:53:33
+		strRecoveryTime   	1970-01-01 08:00:00
+		alarmTypeID   	323058
+		meName   	88
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LSYC
+		affectedBusinessCodes   	
+>>解析事件636759完毕
+
+Session is alive !
+in the function disconnect_structured_push_consumer .

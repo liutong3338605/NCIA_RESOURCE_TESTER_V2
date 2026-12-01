@@ -1,0 +1,18 @@
+# Bundled JREs (282 MB) are shipped in the GitHub Release ZIP, not committed here.
+jre/
+build/
+*.class
+
+# On-site scratch output, not part of the tool
+1.txt
+2.txt
+55.txt
+66.txt
+7.txt
+all.txt
+windows
+windows.txt
+*.log
+
+.DS_Store
+Thumbs.db

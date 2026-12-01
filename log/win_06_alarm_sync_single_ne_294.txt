@@ -1,0 +1,795 @@
+G:\WorkSpace_NCIA\NCIA_RESOURCE_TESTER_V2
+NmsSession_Impl
+IOR:000000000000003149444C3A6D746E6D2E746D666F72756D2E6F72672F6E6D7353657373696F6E2F4E6D7353657373696F6E5F493A312E3000000000000000010000000000000070000102000000000D3137322E32392E3132382E310000F5830000001C5374616E64617264496D706C4E616D652F00200A391647320E010B3C000000020000000000000008000000004A414300000000010000001C00000000000100010000000105010001000101090000000105010001
+IOR:000000000000003149444C3A6D746E6D2E746D666F72756D2E6F72672F656D7353657373696F6E2F456D7353657373696F6E5F493A312E3000000000000000010000000000000078000102000000000E31302E3230302E3230362E39360024650000001F313738303231393933302F73657373696F6E2F0615200A341E240349010A1400000000020000000000000008000000004A41430000000001000000200000000000010001000000010501000100010109000000020501000100010100
+Session is alive !
+Manager:ManagedElement
+----------------------------getAllActiveAlarms with neid:294started-----------------
+接收到新的事件636305,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636305
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=EquipmentHolder,Value=/shelf=1
+		nativeProbableCause   	
+		objectTypeQualifier   	EquipmentHolder
+		emsTime   	1796088850156
+		neTime   	1796088850156
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	268632322
+		perceivedSeverity   	4
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	8
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850156
+		strRecoveryTime   	0
+		alarmTypeID   	10
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	cold start
+		affectedBusinessCodes   	null
+>>解析事件636305完毕
+
+接收到新的事件636309,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636309
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=EquipmentHolder,Value=/shelf=1/slot=18
+				Name=Equipment,Value=1.1/power=1
+		nativeProbableCause   	
+		objectTypeQualifier   	Equipment
+		emsTime   	1796088850158
+		neTime   	1796088850158
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	1073878274
+		perceivedSeverity   	2
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	9
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850158
+		strRecoveryTime   	0
+		alarmTypeID   	84
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=18/card=1.1/power=1
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=18/card=1.1/power=1
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	Input voltage below the lower threshold 
+		affectedBusinessCodes   	null
+>>解析事件636309完毕
+
+接收到新的事件636316,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636316
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=EquipmentHolder,Value=/shelf=1/slot=13
+				Name=Equipment,Value=1.1
+		nativeProbableCause   	
+		objectTypeQualifier   	Equipment
+		emsTime   	1796088850174
+		neTime   	1796088850174
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	268501250
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	9
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850174
+		strRecoveryTime   	0
+		alarmTypeID   	4
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=13/card=1.1
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=13/card=1.1
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	card pulled out
+		affectedBusinessCodes   	null
+>>解析事件636316完毕
+
+接收到新的事件636317,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636317
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=EquipmentHolder,Value=/shelf=1/slot=13
+				Name=Equipment,Value=1.1
+		nativeProbableCause   	
+		objectTypeQualifier   	Equipment
+		emsTime   	1796088850174
+		neTime   	1796088850174
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	268503298
+		perceivedSeverity   	2
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	9
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850174
+		strRecoveryTime   	0
+		alarmTypeID   	312137
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=13/card=1.1
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=13/card=1.1
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	Card Power Off Alarm
+		affectedBusinessCodes   	null
+>>解析事件636317完毕
+
+接收到新的事件636330,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636330
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=EquipmentHolder,Value=/shelf=1/slot=1
+				Name=Equipment,Value=1.1
+		nativeProbableCause   	
+		objectTypeQualifier   	Equipment
+		emsTime   	1796088850176
+		neTime   	1796088850176
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	268632322
+		perceivedSeverity   	4
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	9
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850176
+		strRecoveryTime   	0
+		alarmTypeID   	10
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=1/card=1.1
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=1/card=1.1
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	cold start
+		affectedBusinessCodes   	null
+>>解析事件636330完毕
+
+接收到新的事件636331,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636331
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=PTP,Value=/shelf=1/slot=4/card=1.1/port=1#portType=1
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	1796088850176
+		neTime   	1796088850176
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	1342308610
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	0
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850176
+		strRecoveryTime   	0
+		alarmTypeID   	301
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=4/card=1.1/port=1#portType=1
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=4/card=1.1/port=1#portType=1
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	E1 R_LOS
+		affectedBusinessCodes   	null
+>>解析事件636331完毕
+
+接收到新的事件636333,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636333
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=PTP,Value=shelf=1/slot=4/card=1.1/port=1#portType=361
+				Name=CTP,Value=/sts3c_au4-j=1/vt2_tu12-k=1-l=1-m=1
+		nativeProbableCause   	
+		objectTypeQualifier   	CTP
+		emsTime   	1796088850261
+		neTime   	1796088850261
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	1342646530
+		perceivedSeverity   	2
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	0
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850261
+		strRecoveryTime   	0
+		alarmTypeID   	1065
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=4/card=1.1/port=1#portType=361/sts3c_au4-j=1/vt2_tu12-k=1-l=1-m=1
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=4/card=1.1/port=1#portType=361/sts3c_au4-j=1/vt2_tu12-k=1-l=1-m=1
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	TU_AIS
+		affectedBusinessCodes   	null
+>>解析事件636333完毕
+
+接收到新的事件636335,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636335
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=EquipmentHolder,Value=/shelf=1/slot=8
+				Name=Equipment,Value=1.1
+		nativeProbableCause   	
+		objectTypeQualifier   	Equipment
+		emsTime   	1796088850262
+		neTime   	1796088850262
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	268501250
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	9
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850262
+		strRecoveryTime   	0
+		alarmTypeID   	4
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=8/card=1.1
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=8/card=1.1
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	card pulled out
+		affectedBusinessCodes   	null
+>>解析事件636335完毕
+
+接收到新的事件636336,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636336
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=EquipmentHolder,Value=/shelf=1/slot=8
+				Name=Equipment,Value=1.1
+		nativeProbableCause   	
+		objectTypeQualifier   	Equipment
+		emsTime   	1796088850262
+		neTime   	1796088850262
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	268503298
+		perceivedSeverity   	2
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	9
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850262
+		strRecoveryTime   	0
+		alarmTypeID   	312137
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=8/card=1.1
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=8/card=1.1
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	Card Power Off Alarm
+		affectedBusinessCodes   	null
+>>解析事件636336完毕
+
+接收到新的事件636338,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636338
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=PTP,Value=/shelf=1/slot=16/card=1.1/port=1#portType=9
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	1796088850263
+		neTime   	1796088850263
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	1342505218
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	0
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850263
+		strRecoveryTime   	0
+		alarmTypeID   	253
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=16/card=1.1/port=1#portType=9
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=16/card=1.1/port=1#portType=9
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	fiber port R_LOS
+		affectedBusinessCodes   	null
+>>解析事件636338完毕
+
+接收到新的事件636339,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636339
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=PTP,Value=/shelf=1/slot=16/card=1.1/port=2#portType=9
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	1796088850264
+		neTime   	1796088850264
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	1342505218
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	0
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850264
+		strRecoveryTime   	0
+		alarmTypeID   	253
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=16/card=1.1/port=2#portType=9
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=16/card=1.1/port=2#portType=9
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	fiber port R_LOS
+		affectedBusinessCodes   	null
+>>解析事件636339完毕
+
+接收到新的事件636340,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636340
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=PTP,Value=/shelf=1/slot=16/card=1.1/port=3#portType=9
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	1796088850264
+		neTime   	1796088850264
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	1342505218
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	0
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850264
+		strRecoveryTime   	0
+		alarmTypeID   	253
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=16/card=1.1/port=3#portType=9
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=16/card=1.1/port=3#portType=9
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	fiber port R_LOS
+		affectedBusinessCodes   	null
+>>解析事件636340完毕
+
+接收到新的事件636341,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636341
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=PTP,Value=/shelf=1/slot=16/card=1.1/port=4#portType=9
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	1796088850265
+		neTime   	1796088850265
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	1342505218
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	0
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850265
+		strRecoveryTime   	0
+		alarmTypeID   	253
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=16/card=1.1/port=4#portType=9
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=16/card=1.1/port=4#portType=9
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	fiber port R_LOS
+		affectedBusinessCodes   	null
+>>解析事件636341完毕
+
+接收到新的事件636349,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636349
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=PTP,Value=/shelf=1/slot=7/card=1.1/port=1#portType=361
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	1796088850268
+		neTime   	1796088850268
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	1342636546
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	0
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850268
+		strRecoveryTime   	0
+		alarmTypeID   	1005
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=7/card=1.1/port=1#portType=361
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=7/card=1.1/port=1#portType=361
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	R_LOF
+		affectedBusinessCodes   	null
+>>解析事件636349完毕
+
+接收到新的事件636350,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636350
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=294
+				Name=PTP,Value=/shelf=1/slot=7/card=1.1/port=2#portType=361
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	1796088850270
+		neTime   	1796088850270
+		isClearable   	false
+		probableCause   	UNIDENTIFIED
+		probableCauseQualifier   	1342636290
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[10.200.206.126[Hamasaki]]
+		NativeEMSName   	[10.200.206.126[Hamasaki]]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	0
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	1796088850270
+		strRecoveryTime   	0
+		alarmTypeID   	163
+		meName   	294
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=294/shelf=1/slot=7/card=1.1/port=2#portType=361
+		additionalInfo   	Name=IPAddress,Value=10.200.206.126
+				Name=DeviceName,Value=[10.200.206.126[Hamasaki]]
+				Name=DeviceType,Value=iTN8600-A
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=294
+				Name=LocalLocationUrl,Value=/ne=294/shelf=1/slot=7/card=1.1/port=2#portType=361
+				Name=SrcDeviceName,Value=10.200.206.126
+		ALARM_NAME   	INPUT_LOS
+		affectedBusinessCodes   	null
+>>解析事件636350完毕
+
+----------------------------getAllActiveAlarms finished --------------

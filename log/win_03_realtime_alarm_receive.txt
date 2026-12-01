@@ -1,0 +1,618 @@
+G:\WorkSpace_NCIA\NCIA_RESOURCE_TESTER_V2
+NmsSession_Impl
+IOR:000000000000003149444C3A6D746E6D2E746D666F72756D2E6F72672F6E6D7353657373696F6E2F4E6D7353657373696F6E5F493A312E3000000000000000010000000000000070000102000000000D3137322E32392E3132382E310000F55A0000001C5374616E64617264496D706C4E616D652F00200A39163D164A01282A000000020000000000000008000000004A414300000000010000001C00000000000100010000000105010001000101090000000105010001
+IOR:000000000000003149444C3A6D746E6D2E746D666F72756D2E6F72672F656D7353657373696F6E2F456D7353657373696F6E5F493A312E3000000000000000010000000000000078000102000000000E31302E3230302E3230362E39360024650000001F313738303231393933302F73657373696F6E2F060E200A341E240349010A1400000000020000000000000008000000004A41430000000001000000200000000000010001000000010501000100010109000000020501000100010100
+Session is alive !
+in the function StructuredPushConsumerImpl .
+接收到新的事件636645,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636645
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:48:45
+		neTime   	2026-12-01 09:48:45
+		isClearable   	false
+		probableCause   	unidentified
+		probableCauseQualifier   	500024
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:48:45
+		strRecoveryTime   	1970-01-01 08:00:00
+		alarmTypeID   	500024
+		meName   	88
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LINK_DOWN
+		affectedBusinessCodes   	
+>>解析事件636645完毕
+
+接收到新的事件636646,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636646
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:48:45
+		neTime   	2026-12-01 09:48:45
+		isClearable   	false
+		probableCause   	unidentified
+		probableCauseQualifier   	323058
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:48:45
+		strRecoveryTime   	1970-01-01 08:00:00
+		alarmTypeID   	323058
+		meName   	88
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LSYC
+		affectedBusinessCodes   	
+>>解析事件636646完毕
+
+接收到新的事件636645,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636645
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:48:45
+		neTime   	2026-12-01 09:48:45
+		isClearable   	true
+		probableCause   	unidentified
+		probableCauseQualifier   	500024
+		perceivedSeverity   	5
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:48:45
+		strRecoveryTime   	2026-12-01 09:48:47
+		alarmTypeID   	500024
+		meName   	88
+		iStatus   	1
+		iadminStatus   	2
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LINK_DOWN
+		affectedBusinessCodes   	
+>>解析事件636645完毕
+
+接收到新的事件636646,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636646
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:48:45
+		neTime   	2026-12-01 09:48:45
+		isClearable   	true
+		probableCause   	unidentified
+		probableCauseQualifier   	323058
+		perceivedSeverity   	5
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:48:45
+		strRecoveryTime   	2026-12-01 09:48:47
+		alarmTypeID   	323058
+		meName   	88
+		iStatus   	1
+		iadminStatus   	2
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LSYC
+		affectedBusinessCodes   	
+>>解析事件636646完毕
+
+接收到新的事件8328,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_HEARTBEAT	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	8328
+		objectName   	Name=EMS,Value=Raisecom/NNM
+		objectTypeQualifier   	OT_EMS
+		emsTime   	2026-12-01 09:48:49
+		heartbeatinterval   	10
+		objectType   	>>解析事件8328完毕
+
+Session is alive !
+接收到新的事件8329,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_HEARTBEAT	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	8329
+		objectName   	Name=EMS,Value=Raisecom/NNM
+		objectTypeQualifier   	OT_EMS
+		emsTime   	2026-12-01 09:48:59
+		heartbeatinterval   	10
+		objectType   	>>解析事件8329完毕
+
+Session is alive !
+接收到新的事件636653,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636653
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:49:05
+		neTime   	2026-12-01 09:49:05
+		isClearable   	false
+		probableCause   	unidentified
+		probableCauseQualifier   	500024
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:49:05
+		strRecoveryTime   	1970-01-01 08:00:00
+		alarmTypeID   	500024
+		meName   	88
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LINK_DOWN
+		affectedBusinessCodes   	
+>>解析事件636653完毕
+
+接收到新的事件636654,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636654
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:49:05
+		neTime   	2026-12-01 09:49:05
+		isClearable   	false
+		probableCause   	unidentified
+		probableCauseQualifier   	323058
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:49:05
+		strRecoveryTime   	1970-01-01 08:00:00
+		alarmTypeID   	323058
+		meName   	88
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LSYC
+		affectedBusinessCodes   	
+>>解析事件636654完毕
+
+接收到新的事件636653,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636653
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:49:05
+		neTime   	2026-12-01 09:49:05
+		isClearable   	true
+		probableCause   	unidentified
+		probableCauseQualifier   	500024
+		perceivedSeverity   	5
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:49:05
+		strRecoveryTime   	2026-12-01 09:49:06
+		alarmTypeID   	500024
+		meName   	88
+		iStatus   	1
+		iadminStatus   	2
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LINK_DOWN
+		affectedBusinessCodes   	
+>>解析事件636653完毕
+
+接收到新的事件636654,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636654
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:49:05
+		neTime   	2026-12-01 09:49:05
+		isClearable   	true
+		probableCause   	unidentified
+		probableCauseQualifier   	323058
+		perceivedSeverity   	5
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:49:05
+		strRecoveryTime   	2026-12-01 09:49:06
+		alarmTypeID   	323058
+		meName   	88
+		iStatus   	1
+		iadminStatus   	2
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LSYC
+		affectedBusinessCodes   	
+>>解析事件636654完毕
+
+接收到新的事件8330,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_HEARTBEAT	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	8330
+		objectName   	Name=EMS,Value=Raisecom/NNM
+		objectTypeQualifier   	OT_EMS
+		emsTime   	2026-12-01 09:49:09
+		heartbeatinterval   	10
+		objectType   	>>解析事件8330完毕
+
+接收到新的事件636658,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636658
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:49:09
+		neTime   	2026-12-01 09:49:09
+		isClearable   	false
+		probableCause   	unidentified
+		probableCauseQualifier   	500024
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:49:09
+		strRecoveryTime   	1970-01-01 08:00:00
+		alarmTypeID   	500024
+		meName   	88
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LINK_DOWN
+		affectedBusinessCodes   	
+>>解析事件636658完毕
+
+接收到新的事件636659,开始解析<<
+	事件头部信息:
+	固定头部信息:
+		事件域		事件类型	事件名称
+		tmf_mtnm	NT_ALARM	
+	可变头部信息:
+		属性名		属性值
+	事件的主要内容:
+		属性名		属性值
+		notificationId   	636659
+		objectName   	Name=EMS,Value=Raisecom/NNM
+				Name=ManagedElement,Value=88
+				Name=PTP,Value=/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		nativeProbableCause   	
+		objectTypeQualifier   	PTP
+		emsTime   	2026-12-01 09:49:09
+		neTime   	2026-12-01 09:49:09
+		isClearable   	false
+		probableCause   	unidentified
+		probableCauseQualifier   	323058
+		perceivedSeverity   	1
+		acknowledgeIndication   	1
+		additionalText   	[8200-II_10.200.206.104]
+		NativeEMSName   	[8200-II_10.200.206.104]
+		rcaiIndicator   	false
+		ObjectType   	5
+		IS_AFFECT_SERVICE   	UNKNOW
+		ALARM_CATEGORY   	3
+		RelationAlarm   	0
+		ALARM_RATE   	96
+		ALARM_ROOT   	0
+		strUptime   	2026-12-01 09:49:09
+		strRecoveryTime   	1970-01-01 08:00:00
+		alarmTypeID   	323058
+		meName   	88
+		iStatus   	2
+		iadminStatus   	0
+		ALARM_TYPE_HOWTO   	
+		ALARM_CATEGORY_ENUM   	UNKNOW
+		URL   	/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+		additionalInfo   	Name=IPAddress,Value=10.200.206.104
+				Name=DeviceName,Value=[8200-II_10.200.206.104]
+				Name=DeviceType,Value=DCIBOX Device
+				Name=cus_name,Value=
+				Name=CircuitID,Value=
+				Name=LocalNeID,Value=88
+				Name=LocalLocationUrl,Value=/ne=88/shelf=1/slot=2/card=1.1/port=1#portType=8201
+				Name=SrcDeviceName,Value=[8200-II_10.200.206.104]
+				Name=IS_LOCAL,Value=1
+				Name=ROOM,Value=
+				Name=GATE,Value=[8200-II_10.200.206.104]
+				Name=CITY,Value=
+		ALARM_NAME   	LSYC
+		affectedBusinessCodes   	
+>>解析事件636659完毕
+
+Session is alive !
+in the function disconnect_structured_push_consumer .
